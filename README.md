@@ -1,7 +1,7 @@
 ### Hi there, I'm Srikanth, nice to meet you! 👋
 
 - 🧠 **2025 Tech Interests**: AWS, Java Spring Boot, Nest.js, React, and Cloud Computing.
-- 💼 **Current Project**: [fitchatly.com](https://fitchatly.com) - A React-based chat application with a fully integrated AWS infrastructure.
+- 💼 **Current Project**: A React-based chat application with a fully integrated AWS infrastructure.
 
 <!--
 ## 🚀 Current Projects:
@@ -26,7 +26,7 @@
 
 ### Languages:
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=osumed&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=osumed&layout=compact)
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -60,7 +60,7 @@
 ## 📫 Contact me 
 
  <!-- <a href="https://twitter.com/Colin_But"><img src="https://www.vectorlogo.zone/logos/twitter/twitter-icon.svg" width="40" height="40"/></a>   -->
-<a href="https://www.linkedin.com/in/srikanthmed//"><img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" width="28" height="28"/></a>
+<a href="https://www.linkedin.com/in/srikanthmed"><img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" width="28" height="28"/></a>
 <a href = "mailto: srikanthsmedicherla@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" ></a>
 
   
