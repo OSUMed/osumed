@@ -3,33 +3,12 @@
 - 🧠 **2026 Tech Interests**: AWS, Nest.js and React.
 - 💼 **Current Project**: A cross-platform exercise tracker I built to stay
 consistent with my rehabilitation exercises.
+[Quick Tour](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movestack-quick-tour.mp4)
+[Getting Started](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movekeep-getting-started-v3.mp4)
+[GitHub Repository](https://github.com/OSUMed/movestack)
+
 <img width="1672" height="941" alt="movekeepintro" src="https://github.com/user-attachments/assets/6724afc7-9548-4cd2-831b-7fe0eaf1297b" />
 
-Links:
-1. Product tours:
-   
-- [Quick Tour](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movestack-quick-tour.mp4) — An overview of the application and its core features.
-- [Getting Started](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movekeep-getting-started-v3.mp4) — Quick guide on the workflow the app was built around.
-2. Repo: [GitHub Repository](https://github.com/OSUMed/movestack)
-
-<!--
-## 🚀 Current Projects:
-
-### Bank Application 
-- **Description**: Bank Application to practice Many to Many & other relationships. 
-- **Tech Stack**: Java Springboot, SQL, Thymeleaf.
-- **Links**: 
-  - 🔗 [Live Site](https://bankapplication.up.railway.app/users)
-  - 📁 [GitHub Repo](https://github.com/OSUMed/BankApplicationSpringboot)
-
-### Job Navi 
-- **Description**: Job Application Helper
-- **Tech Stack**: React, Typescript, Material UI, SQL, Java Springboot.
-- **Links**: 
-  - 🔗 [Live Site](https://jobtrackerfe.netlify.app/) 
-  - 📁 [GitHub Repo](https://github.com/OSUMed/Job-Navi-FrontEnd/tree/main)
-
--->
 
 ## 🛠️ Technologies & Tools
 
