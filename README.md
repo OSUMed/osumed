@@ -1,6 +1,5 @@
 ### Hi there, I'm Srikanth, nice to meet you! 👋
 
-- 🧠 **2026 Tech Interests**: AWS, Nest.js and React.
 - 💼 **Current Project**: A cross-platform exercise tracker I built to stay
 consistent with my rehabilitation exercises.
 [Quick Tour](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movestack-quick-tour.mp4) |
