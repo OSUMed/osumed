@@ -1,7 +1,13 @@
 ### Hi there, I'm Srikanth, nice to meet you! 👋
 
-- 🧠 **2025 Tech Interests**: AWS, Java Spring Boot, Nest.js, React, and Cloud Computing.
-- 💼 **Current Project**: A React-based chat application with a fully integrated AWS infrastructure.
+- 🧠 **2026 Tech Interests**: AWS, Nest.js and React.
+- 💼 **Current Project**: A cross-platform exercise tracker I built to stay
+consistent with my rehabilitation exercises.
+
+[![MoveKeep](assets/movekeep-showcase.png)](https://github.com/OSUMed/movestack)
+
+[GitHub Repository](https://github.com/OSUMed/movestack) |
+[Product Demo](https://tinyurl.com/movekeep)
 
 <!--
 ## 🚀 Current Projects:
