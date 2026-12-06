@@ -1,7 +1,11 @@
 ### Hi there, I'm Srikanth, nice to meet you! 👋
 
-- 💼 **Current Project**: A cross-platform exercise tracker I built to stay
-consistent with my rehabilitation exercises.
+I'm a full-stack software engineer working with TypeScript, React, NestJS, PostgreSQL, and AWS.
+
+- 💼 **Current Project**:
+
+A cross-platform exercise tracker I built to stay consistent with my rehabilitation exercises.
+
 [Quick Tour](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movestack-quick-tour.mp4) |
 [Getting Started](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movekeep-getting-started-v3.mp4) |
 [GitHub Repository](https://github.com/OSUMed/movestack)
