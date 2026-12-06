@@ -2,7 +2,7 @@
 
 I'm a full-stack software engineer working with TypeScript, React, NestJS, PostgreSQL, and AWS.
 
-- 💼 **Current Project**:
+### Current Project — MoveKeep
 
 A cross-platform exercise tracker I built to stay consistent with my rehabilitation exercises.
 
