@@ -3,11 +3,14 @@
 - 🧠 **2026 Tech Interests**: AWS, Nest.js and React.
 - 💼 **Current Project**: A cross-platform exercise tracker I built to stay
 consistent with my rehabilitation exercises.
+<img width="1672" height="941" alt="movekeepintro" src="https://github.com/user-attachments/assets/6724afc7-9548-4cd2-831b-7fe0eaf1297b" />
 
-[![MoveKeep](assets/movekeep-showcase.png)](https://github.com/OSUMed/movestack)
-
-[GitHub Repository](https://github.com/OSUMed/movestack) |
-[Product Demo](https://tinyurl.com/movekeep)
+Links:
+1. Product tours:
+   
+- [Quick Tour](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movestack-quick-tour.mp4) — An overview of the application and its core features.
+- [Getting Started](https://wujaixtozyjfthofmrbu.supabase.co/storage/v1/object/public/tutorials/movekeep-getting-started-v3.mp4) — Quick guide on the workflow the app was built around.
+2. Repo: [GitHub Repository](https://github.com/OSUMed/movestack)
 
 <!--
 ## 🚀 Current Projects:
