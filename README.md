@@ -2,6 +2,15 @@
 
 I'm a full-stack software engineer working with TypeScript, React, NestJS, PostgreSQL, and AWS.
 
+### Current Project — DayKeep
+
+A native habit and deep-work tracker for iPhone, Mac and Apple Watch, built with Swift, SwiftUI, SwiftData and CloudKit. It shares one focus timer across devices and includes a local MCP server so Claude can read and log habits.
+
+[Showcase Video](https://github.com/OSUMed/daykeep-showcase/releases/download/v1/daykeep-showcase.mp4) |
+[Overview](https://github.com/OSUMed/daykeep-showcase)
+
+<a href="https://github.com/OSUMed/daykeep-showcase/releases/download/v1/daykeep-showcase.mp4"><img width="1672" alt="DayKeep on Mac, iPhone and Apple Watch" src="https://raw.githubusercontent.com/OSUMed/daykeep-showcase/main/hero.png" /></a>
+
 ### Current Project — MoveKeep
 
 A cross-platform exercise tracker I built to stay consistent with my rehabilitation exercises.
@@ -11,17 +20,6 @@ A cross-platform exercise tracker I built to stay consistent with my rehabilitat
 [GitHub Repository](https://github.com/OSUMed/movestack)
 
 <img width="1672" height="941" alt="movekeepintro" src="https://github.com/user-attachments/assets/6724afc7-9548-4cd2-831b-7fe0eaf1297b" />
-
-
-### Also Building — DayKeep
-
-A native habit and deep-work tracker for iPhone, Mac and Apple Watch, built with Swift, SwiftUI, SwiftData and CloudKit. It shares one focus timer across devices and includes a local MCP server so Claude can read and log habits.
-
-[Showcase Video](https://github.com/OSUMed/daykeep-showcase/releases/download/v1/daykeep-showcase.mp4) |
-[Overview](https://github.com/OSUMed/daykeep-showcase)
-
-<a href="https://github.com/OSUMed/daykeep-showcase/releases/download/v1/daykeep-showcase.mp4"><img width="1672" alt="DayKeep on Mac, iPhone and Apple Watch" src="https://raw.githubusercontent.com/OSUMed/daykeep-showcase/main/hero.png" /></a>
-
 
 ## 🛠️ Technologies & Tools
 
