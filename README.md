@@ -6,12 +6,12 @@ I'm a full-stack software engineer working with TypeScript, React, NestJS, Postg
 
 A native habit and deep-work tracker for iPhone, Mac and Apple Watch, built with Swift, SwiftUI, SwiftData and CloudKit. It shares one focus timer across devices and includes a local MCP server so Claude can read and log habits.
 
-[Showcase Video](https://github.com/OSUMed/daykeep-showcase/releases/download/v1/daykeep-showcase.mp4) |
+[Showcase Video](https://osumed.github.io/daykeep-showcase/) |
 [Overview](https://github.com/OSUMed/daykeep-showcase)
 
-<a href="https://github.com/OSUMed/daykeep-showcase/releases/download/v1/daykeep-showcase.mp4"><img width="1672" alt="DayKeep on Mac, iPhone and Apple Watch" src="https://raw.githubusercontent.com/OSUMed/daykeep-showcase/main/hero.png" /></a>
+<a href="https://osumed.github.io/daykeep-showcase/"><img width="1672" alt="DayKeep on Mac, iPhone and Apple Watch" src="https://raw.githubusercontent.com/OSUMed/daykeep-showcase/main/hero.png" /></a>
 
-### Current Project — MoveKeep
+### Also Building — MoveKeep
 
 A cross-platform exercise tracker I built to stay consistent with my rehabilitation exercises.
 
@@ -31,11 +31,13 @@ A cross-platform exercise tracker I built to stay consistent with my rehabilitat
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
 
 ### Frameworks & Libraries
 
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white)
 
